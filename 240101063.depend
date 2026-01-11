@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1736153413 source:c:\users\user\onedrive\desktop\lab\lab\240101063\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
